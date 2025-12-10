@@ -1,0 +1,6 @@
+api\model\Pet.class
+api\client\PetClient.class
+api\model\Category.class
+api\model\Tag.class
+api\utils\PetFactory.class
+api\tests\PetTests.class
